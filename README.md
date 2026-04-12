@@ -1,6 +1,6 @@
-<p align="center">
-  <b><font size="6">Hi 👋, I'm Əli İsgəndərov</font></b>
-</p>
+<h3 align="center">
+  <b>Hi 👋, I'm Əli İsgəndərov</b>
+</h3>
 
 <hr>
 
