@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Əli İsgəndərov</h1>
 
+<hr>
 
 <h3>👨‍💻 About me:</h3>
 <p>
