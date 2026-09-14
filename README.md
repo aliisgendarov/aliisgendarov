@@ -8,7 +8,7 @@
 
 - 🎓 IT student from Azerbaijan
 - 💻 Passionate about software development and problem solving
-- 🌱 Currently learning **SQL**
+- 🌱 Currently learning **ORM** Technologies (**Entity Framework Core** and **Dapper**)
 - 📚 Experienced with **Object-Oriented Programming (OOP)** using **C++** and **C#**
 - 🎯 Goal: Become a **.NET Full Stack Developer**
 - 📫 Reach me at: **ali.isgendarov@gmail.com**
@@ -32,4 +32,5 @@
 
 - SQL
 - Advanced C#
+- ORM
 - .NET Development
